@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<form>
+    <label for="username">Enter the username</label>
+    <input type="text" 
+    minlength="3"
+    maxlength="30"
+    placeholder="Enter the username"
+    id="username"
+    name="username"
+    required/>
+
+    <br><br/>
+    <label for="age">Enter the age</label>
+    <input type="number"
+    min="18" max="40"
+    id="age" name="age"/>
+
+    <br><br>
+    <label for="dob">Enter the dob</label>
+    <input type="date"
+    id="dob"
+    name="dob"
+    min="2026-01-01" 
+    max="2026-01-31"
+    required/>
+    <br><br>
+    <label for="image">Upload your image</label>
+    <input type="file" id="image" name="image" accept=".jpg"
+    required/>
+
+    <br><br>
+    <label for="password">Enter password</label>
+    <input type="password"
+    id="password"
+    name="password"
+    pattern="[A-Za-z0-9]{8-16}"/>
+    <br><br>
+    <label for="volume">select volume</label>
+    <input type="range" name="vol" id="volume"
+    value="0"
+    step="10"/>
+    <br><br>
+    <label for="aadhar">Aadhar</label>
+    <input type="text" value="123456789012" readonly/>
+    <input type="submit" value="register"/>
+
+    <br><br>
+    <label for="gender">select your gender</label>
+    <input type="radio" name="gender" id="male" checked/>
+    <label for="male">Male</label>
+    <label for="female">Female</label>
+    <input type="radio" name="gender" id="female"/>
+    <input type="radio"  name="gender" id="others"/>
+    <label for="others">others</label>
+
+    <br/><br/>
+    <label for="">select your skills</label>
+    <input type="checkbox" name="skills" id="java"/>
+    <label for="java">java</label>
+    <input type="checkbox"
+    name="skills"
+    id="html"
+    checked/>
+    <label for="html">html</label>
+
+
+</form>
+</body>
+</html>
